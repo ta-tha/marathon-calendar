@@ -1,160 +1,5 @@
 [
   {
-    "id": "marathongo-제14회-안중근-평화-마라톤-2026-11-29",
-    "title": "제14회 안중근 평화 마라톤",
-    "eventDate": "2026-11-29",
-    "registrationStart": "2026-07-31",
-    "registrationEnd": "2026-11-22",
-    "location": "여의도공원 문화의마당",
-    "region": "서울",
-    "distances": [
-      "10K",
-      "5K"
-    ],
-    "organizer": "안중근평화재단청년아카데미",
-    "sourceUrl": "http://ajgrun.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://ajgrun.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://ajgrun.kr/img/2025/og_img_ajg_2026.jpg"
-  },
-  {
-    "id": "marathongo-가야왕도-김해-전국어울림-마라톤대회-2026-11-29",
-    "title": "가야왕도 김해 전국어울림 마라톤대회",
-    "eventDate": "2026-11-29",
-    "registrationStart": "2026-08-13",
-    "registrationEnd": "2026-10-25",
-    "location": "롯데워터파크 제3주차장",
-    "region": "경남",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "김해시장애인육상연맹",
-    "sourceUrl": "http://gimhaemarathon.imweb.me/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://gimhaemarathon.imweb.me/",
-    "source": "마라톤GO",
-    "posterUrl": "https://cdn.imweb.me/upload/S202607265a2dc8b3931e2/51bf44aaa8250.png"
-  },
-  {
-    "id": "marathongo-2026-새한미디어-마라톤-2026-11-29",
-    "title": "2026 새한미디어 마라톤",
-    "eventDate": "2026-11-29",
-    "registrationStart": "2026-08-17",
-    "registrationEnd": "2026-11-16",
-    "location": "평화의공원 평화광장",
-    "region": "서울",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "새한일보",
-    "sourceUrl": "http://sh-run.co.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://sh-run.co.kr/",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-2026-정읍공동체-프리마켓-마라톤-2026-11-29",
-    "title": "2026 정읍공동체 프리마켓 마라톤",
-    "eventDate": "2026-11-29",
-    "registrationStart": "2026-08-18",
-    "registrationEnd": "2026-11-15",
-    "location": "정읍천변 어린이전용축구장",
-    "region": "전북",
-    "distances": [
-      "10K",
-      "5K",
-      "5km가족부(2인1조)",
-      "10km 단체전(3인1조)"
-    ],
-    "organizer": "대흥리마을공동체,정읍시공동체협",
-    "sourceUrl": "http://www.xn--ob0bs4k27c8xc9da633vynbkyur2ft5hckl.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.xn--ob0bs4k27c8xc9da633vynbkyur2ft5hckl.kr/",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-2026-원주-치악마라톤-2026-11-29",
-    "title": "2026 원주 치악마라톤",
-    "eventDate": "2026-11-29",
-    "registrationStart": "2026-09-17",
-    "registrationEnd": "2026-10-30",
-    "location": "원주종합운동장",
-    "region": "강원",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "강원도민일보, 원주시육상연맹",
-    "sourceUrl": "http://wonju.raceplan.co.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://wonju.raceplan.co.kr/",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-2026-천안-희망나눔-마라톤-2026-11-29",
-    "title": "2026 천안 희망나눔 마라톤",
-    "eventDate": "2026-11-29",
-    "registrationStart": "2026-07-31",
-    "registrationEnd": "2026-11-28",
-    "location": "천안 독립기념관",
-    "region": "충남",
-    "distances": [
-      "10K",
-      "5K",
-      "3.56KM 걷기"
-    ],
-    "organizer": "주식회사 오소컴퍼니",
-    "sourceUrl": "http://runwithus.co.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://runwithus.co.kr",
-    "source": "마라톤GO",
-    "posterUrl": "https://cdn.imweb.me/upload/S20250521e8c418155c4a1/7158d79317e2a.png"
-  },
-  {
-    "id": "marathongo-2026-서울사랑마라톤-2026-11-29",
-    "title": "2026 서울사랑마라톤",
-    "eventDate": "2026-11-29",
-    "registrationStart": "2026-09-24",
-    "registrationEnd": "2026-10-31",
-    "location": "서울 성북구 석관동 일대",
-    "region": "서울",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "서울특별시육상연맹",
-    "sourceUrl": "https://seoulloverun.com",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "https://seoulloverun.com",
-    "source": "마라톤GO",
-    "posterUrl": "https://seoulloverun.com/seoul-love-run-hero.jpg"
-  },
-  {
-    "id": "marathongo-제9회-광진구청장배-육상대회-2026-11-29",
-    "title": "제9회 광진구청장배 육상대회",
-    "eventDate": "2026-11-29",
-    "registrationStart": "2026-09-28",
-    "registrationEnd": "2026-11-11",
-    "location": "중곡동 중랑천 물놀이장 옆",
-    "region": "서울",
-    "distances": [
-      "10K"
-    ],
-    "organizer": "광진구체육회(광진구육상연맹)",
-    "sourceUrl": "http://ksgaaf.co.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://ksgaaf.co.kr/",
-    "source": "마라톤GO",
-    "posterUrl": "https://cdn.imweb.me/upload/S20240205a021dd5619234/4a885014608a6.png"
-  },
-  {
     "id": "marathongo-2026-전국마라톤협회-금산-골드런-마라톤-2026-12-05",
     "title": "2026 전국마라톤협회 금산 골드런 마라톤",
     "eventDate": "2026-12-05",
@@ -701,8 +546,7 @@
     "sourceUrl": "http://42195race.com/",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://42195race.com/",
-    "source": "마라톤GO",
-    "posterUrl": "http://42195race.com/title_img20262.jpg"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-2026이순신런페스타-2026-12-13",
@@ -793,7 +637,7 @@
     ],
     "organizer": "마포공동체라디오",
     "sourceUrl": "http://slowrun.kr",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://slowrun.kr",
     "source": "마라톤GO"
   },
@@ -1022,7 +866,8 @@
     "sourceUrl": "http://kihogprun.co.kr",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://kihogprun.co.kr",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://kihogprun.co.kr/title_img.jpg"
   },
   {
     "id": "marathongo-2027-평창-대관령-알몸마라톤-2027-01-31",
@@ -1308,7 +1153,7 @@
     ],
     "organizer": "경기신문",
     "sourceUrl": "http://ggimarathon.com",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://ggimarathon.com",
     "source": "마라톤GO"
   },
@@ -1328,10 +1173,10 @@
     ],
     "organizer": "전북중앙신문",
     "sourceUrl": "https://jbrun31.com",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "https://jbrun31.com",
     "source": "마라톤GO",
-    "posterUrl": "https://jbrun31.com/assets/assets/images/hero-runners-upscaled.png"
+    "posterUrl": "https://jbrun31.com/og-preview.jpg"
   },
   {
     "id": "marathongo-2027-머니투데이방송-삼일절-마라톤-2027-03-01",
@@ -1576,7 +1421,7 @@
     ],
     "organizer": "합천군체육회",
     "sourceUrl": "http://www.hcmrt.or.kr/ko/index.html",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://www.hcmrt.or.kr/ko/index.html",
     "source": "마라톤GO",
     "posterUrl": "https://hcmrt.or.kr/ko/images/company_img.jpg"
@@ -1653,7 +1498,7 @@
     ],
     "organizer": "인천k-마라톤조직위",
     "sourceUrl": "http://k-player.or.kr/incheon2027",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://k-player.or.kr/incheon2027",
     "source": "마라톤GO",
     "posterUrl": "https://k-player.or.kr/incheon2027/og/og-incheon2027.jpg"
@@ -1732,7 +1577,7 @@
     ],
     "organizer": "민주평통포항시협의회",
     "sourceUrl": "http://www.phrun.co.kr/",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://www.phrun.co.kr/",
     "source": "마라톤GO"
   },
@@ -1788,7 +1633,7 @@
     ],
     "organizer": "금강울트라마라톤 운영본부",
     "sourceUrl": "http://gultra100k.kr",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://gultra100k.kr",
     "source": "마라톤GO",
     "posterUrl": "https://cdn.imweb.me/upload/S20261120cfb160fb004d1/8b1eae46e50ef.png"
