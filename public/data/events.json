@@ -546,7 +546,8 @@
     "sourceUrl": "http://42195race.com/",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://42195race.com/",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "http://42195race.com/title_img20262.jpg"
   },
   {
     "id": "marathongo-2026이순신런페스타-2026-12-13",
@@ -1115,8 +1116,7 @@
     "sourceUrl": "http://jp.myrunup.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://jp.myrunup.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://jp.myrunup.kr/jsp/home/images/donghak_sport_hero_front.png"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-제11회-산불조심한국-서울마라톤-2027-02-28",
@@ -1439,7 +1439,7 @@
     ],
     "organizer": "주식회사 락앤런",
     "sourceUrl": "http://rocknrun.kr",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://rocknrun.kr",
     "source": "마라톤GO",
     "posterUrl": "https://cdn.imweb.me/upload/S2023060511d467df56b65/3cfa0641fdea7.png"
