@@ -562,7 +562,7 @@
     ],
     "organizer": "(사)이순신백의종군길마라톤",
     "sourceUrl": "http://yssmarathon.com",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://yssmarathon.com",
     "source": "마라톤GO",
     "posterUrl": "http://yssmarathon.com/wp-content/themes/yss-marathon/assets/hero-statue-dawn.jpg?ver=1.0.52"
@@ -1116,7 +1116,8 @@
     "sourceUrl": "http://jp.myrunup.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://jp.myrunup.kr",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "http://jp.myrunup.kr/jsp/home/images/donghak_sport_hero_front.png"
   },
   {
     "id": "marathongo-제11회-산불조심한국-서울마라톤-2027-02-28",
