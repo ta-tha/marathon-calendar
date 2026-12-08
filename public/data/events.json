@@ -1,172 +1,5 @@
 [
   {
-    "id": "marathongo-2026-부산브릿지-마라톤-2026-12-06",
-    "title": "2026 부산브릿지 마라톤",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-08-01",
-    "registrationEnd": "2026-08-16",
-    "location": "부산 벡스코 제1전시장",
-    "region": "부산",
-    "distances": [
-      "풀코스",
-      "10K"
-    ],
-    "organizer": "KNN,부산시",
-    "sourceUrl": "http://www.busanmarathon.com",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.busanmarathon.com",
-    "source": "마라톤GO",
-    "posterUrl": "http://www.busanmarathon.com/images/logo_kakao.png?ver=1.4"
-  },
-  {
-    "id": "marathongo-2026-황영조-로드레이스-2026-12-06",
-    "title": "2026 황영조 로드레이스",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-08-14",
-    "registrationEnd": "2026-10-30",
-    "location": "정서진 아라타워",
-    "region": "인천",
-    "distances": [
-      "하프",
-      "10K"
-    ],
-    "organizer": "인천광역시육상연맹",
-    "sourceUrl": "http://roadracing.co.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://roadracing.co.kr/",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-사바스티안-사웨-초청기념-월드레코드-마라톤축제-2026-12-06",
-    "title": "사바스티안 사웨 초청기념 월드레코드 마라톤축제",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-09-08",
-    "registrationEnd": "2026-10-30",
-    "location": "금산세계인삼엑스포광장",
-    "region": "충남",
-    "distances": [
-      "10K"
-    ],
-    "organizer": "전국마라톤협회",
-    "sourceUrl": "http://www.mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-제20회-양산전국하프마라톤-2026-12-06",
-    "title": "제20회 양산전국하프마라톤",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-10-01",
-    "registrationEnd": "2026-10-20",
-    "location": "양산종합운동장",
-    "region": "경남",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "양산시체육회, 양산육상연맹",
-    "sourceUrl": "http://ysmarathon.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://ysmarathon.kr",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-2026-청춘런-2026-12-06",
-    "title": "2026 청춘런",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-09-09",
-    "registrationEnd": "2026-11-22",
-    "location": "상암동 평화의공원 평화광장",
-    "region": "서울",
-    "distances": [
-      "10K",
-      "5K"
-    ],
-    "organizer": "런앤런",
-    "sourceUrl": "http://www.youthrun.co.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.youthrun.co.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://www.youthrun.co.kr/%EC%A0%9C6%ED%9A%8C%202026%20%EC%B2%AD%EC%B6%98%EB%9F%B0/images/inc/image.png"
-  },
-  {
-    "id": "marathongo-2026-대전보문산트레일-2026-12-06",
-    "title": "2026 대전보문산트레일",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-08-28",
-    "registrationEnd": "2026-11-28",
-    "location": "오월드 주차장",
-    "region": "전남",
-    "distances": [
-      "15km",
-      "10K"
-    ],
-    "organizer": "명품 파브코리아",
-    "sourceUrl": "http://www.mtrailrun.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.mtrailrun.kr/",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-제1회-정읍-고향사랑기부마라톤-2026-12-06",
-    "title": "제1회 정읍 고향사랑기부마라톤",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-09-22",
-    "registrationEnd": "2026-11-22",
-    "location": "정읍시 내장산 단풍생태공원",
-    "region": "전북",
-    "distances": [
-      "10K",
-      "5K",
-      "5km가족.커플부(2인1조)",
-      "10km 단체전(3인1조)"
-    ],
-    "organizer": "정읍시육상연맹",
-    "sourceUrl": "http://love.myrunup.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://love.myrunup.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://love.myrunup.kr/jsp/home/images/jeongeup_logo.png"
-  },
-  {
-    "id": "marathongo-2026-화순고인돌마라톤-2026-12-06",
-    "title": "2026 화순고인돌마라톤",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-10-20",
-    "registrationEnd": "2026-11-10",
-    "location": "화순공설운동장",
-    "region": "전남",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "화순군체육회, 화순군육상연맹",
-    "sourceUrl": "http://xn--299a84k68cg1cr8pi6h5qsd0i.kr/index.asp",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://xn--299a84k68cg1cr8pi6h5qsd0i.kr/index.asp",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-대전보문산트레일런-2026-12-06",
-    "title": "대전보문산트레일런",
-    "eventDate": "2026-12-06",
-    "registrationStart": "2026-08-15",
-    "registrationEnd": "2026-12-05",
-    "location": "수서역6번출구",
-    "region": "대전",
-    "distances": [
-      "15km"
-    ],
-    "organizer": "파브코리아/명품트레일",
-    "sourceUrl": "http://www.mtrailrun.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.mtrailrun.kr/",
-    "source": "마라톤GO"
-  },
-  {
     "id": "marathongo-2026-소년소녀-가장-돕기-기부런-2026-12-12",
     "title": "2026 소년소녀 가장 돕기 기부런",
     "eventDate": "2026-12-12",
@@ -200,7 +33,7 @@
     ],
     "organizer": "(사)한국유튜브방송협회",
     "sourceUrl": "http://www.powerrun.kr/",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://www.powerrun.kr/",
     "source": "마라톤GO",
     "posterUrl": "http://www.powerrun.kr/img/2024/og_img_2026.jpg"
@@ -376,7 +209,8 @@
     "sourceUrl": "http://42195race.com/",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://42195race.com/",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "http://42195race.com/title_img20262.jpg"
   },
   {
     "id": "marathongo-2026이순신런페스타-2026-12-13",
@@ -829,7 +663,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://hope-young.kr",
     "source": "마라톤GO",
-    "posterUrl": "http://hope-young.kr/img/hope_og_img.jpg"
+    "posterUrl": "http://hope-young.kr/img/nangman_og_img.jpg"
   },
   {
     "id": "marathongo-2027-전마협-청주-무심천-노을-마라톤-2027-02-20",
@@ -1099,7 +933,7 @@
     ],
     "organizer": "창녕군체육회, (주)경남신문사",
     "sourceUrl": "http://www.cngmarathon.co.kr",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://www.cngmarathon.co.kr",
     "source": "마라톤GO",
     "posterUrl": "https://cngmarathon.co.kr/ko/images/company_img.jpg"
