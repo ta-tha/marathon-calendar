@@ -1,140 +1,5 @@
 [
   {
-    "id": "marathongo-2026-소년소녀-가장-돕기-기부런-2026-12-12",
-    "title": "2026 소년소녀 가장 돕기 기부런",
-    "eventDate": "2026-12-12",
-    "registrationStart": "2026-08-18",
-    "registrationEnd": "2026-11-06",
-    "location": "상암동 평화광장",
-    "region": "서울",
-    "distances": [
-      "10K",
-      "5K",
-      "걷기"
-    ],
-    "organizer": "소풍",
-    "sourceUrl": "http://gibukidsrun.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://gibukidsrun.kr",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-제3회-긍정의힘-마라톤-2026-12-12",
-    "title": "제3회 긍정의힘 마라톤",
-    "eventDate": "2026-12-12",
-    "registrationStart": "2026-08-30",
-    "registrationEnd": "2026-12-06",
-    "location": "신정교 하부 영롱이 억새구장",
-    "region": "서울",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "(사)한국유튜브방송협회",
-    "sourceUrl": "http://www.powerrun.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.powerrun.kr/",
-    "source": "마라톤GO",
-    "posterUrl": "http://www.powerrun.kr/img/2024/og_img_2026.jpg"
-  },
-  {
-    "id": "marathongo-2026-one-more-run-2026-12-12",
-    "title": "2026 ONE MORE RUN",
-    "eventDate": "2026-12-12",
-    "registrationStart": "2026-09-14",
-    "registrationEnd": "2026-11-20",
-    "location": "영종구 씨사이드파크 일원",
-    "region": "인천",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "새마펄스",
-    "sourceUrl": "http://www.omrun.co.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.omrun.co.kr",
-    "source": "마라톤GO",
-    "posterUrl": "https://omrun.co.kr/images/og_image.jpg"
-  },
-  {
-    "id": "marathongo-2026-연합뉴스-하남-국제-트레일런-페스티벌-2026-12-12",
-    "title": "2026 연합뉴스 하남 국제 트레일런 페스티벌",
-    "eventDate": "2026-12-12",
-    "registrationStart": "2026-10-08",
-    "registrationEnd": "2026-11-26",
-    "location": "미사경정공원 및 하남시 일대",
-    "region": "경기",
-    "distances": [
-      "10K",
-      "5K",
-      "15km",
-      "28km"
-    ],
-    "organizer": "연합뉴스,하남시,한국체육대학교",
-    "sourceUrl": "http://yhitf.co.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://yhitf.co.kr",
-    "source": "마라톤GO",
-    "posterUrl": "https://cdn.imweb.me/upload/S202609165f0261a7f91e9/378ba6770d083.png"
-  },
-  {
-    "id": "marathongo-2026-성남-헤리티지-런-2026-12-12",
-    "title": "2026 성남 헤리티지 런",
-    "eventDate": "2026-12-12",
-    "registrationStart": "2026-10-21",
-    "registrationEnd": "2026-11-20",
-    "location": "탄천종합운동장",
-    "region": "경기",
-    "distances": [
-      "10K",
-      "5K"
-    ],
-    "organizer": "채널A",
-    "sourceUrl": "http://charun.co.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://charun.co.kr",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-2026-평창-스노우런-2026-12-12",
-    "title": "2026 평창 스노우런",
-    "eventDate": "2026-12-12",
-    "registrationStart": "2026-10-24",
-    "registrationEnd": "2026-11-20",
-    "location": "알펜시아 스키점프센터",
-    "region": "강원",
-    "distances": [
-      "15km"
-    ],
-    "organizer": "평창관광문화재단",
-    "sourceUrl": "http://order.doortoout.com/12/8/78",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://order.doortoout.com/12/8/78",
-    "source": "마라톤GO",
-    "posterUrl": "https://order.doortoout.com/og/og-default.png"
-  },
-  {
-    "id": "marathongo-화성레이스-2026-12-12",
-    "title": "화성레이스",
-    "eventDate": "2026-12-12",
-    "registrationStart": "2026-11-04",
-    "registrationEnd": "2026-11-14",
-    "location": "봉담2생태체육공원",
-    "region": "경기",
-    "distances": [
-      "10K",
-      "5K"
-    ],
-    "organizer": "화성시러닝크루연맹",
-    "sourceUrl": "http://hwaseongrace.com",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://hwaseongrace.com",
-    "source": "마라톤GO",
-    "posterUrl": "https://hwaseongrace.com/assets/img/og-image.jpg"
-  },
-  {
     "id": "marathongo-제36회-진주마라톤-2026-12-13",
     "title": "제36회 진주마라톤",
     "eventDate": "2026-12-13",
@@ -209,8 +74,7 @@
     "sourceUrl": "http://42195race.com/",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://42195race.com/",
-    "source": "마라톤GO",
-    "posterUrl": "http://42195race.com/title_img20262.jpg"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-2026이순신런페스타-2026-12-13",
@@ -243,7 +107,7 @@
     ],
     "organizer": "파브코리아/명품트레일",
     "sourceUrl": "http://www.mtrailrun.kr/",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://www.mtrailrun.kr/",
     "source": "마라톤GO"
   },
@@ -582,8 +446,7 @@
     "sourceUrl": "http://kihogprun.co.kr",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://kihogprun.co.kr",
-    "source": "마라톤GO",
-    "posterUrl": "https://kihogprun.co.kr/title_img.jpg"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-2027-평창-대관령-알몸마라톤-2027-01-31",
@@ -1071,7 +934,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cngmarathon.co.kr",
     "source": "마라톤GO",
-    "posterUrl": "https://cngmarathon.co.kr/ko/images/company_img.jpg"
+    "posterUrl": "https://cngmarathon.co.kr/ko/images/company_img1.jpg"
   },
   {
     "id": "marathongo-2027-부산다대포마라톤-2027-03-14",
@@ -1570,7 +1433,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
     "source": "마라톤GO",
-    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1797066825"
+    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1797146560"
   },
   {
     "id": "marathongo-2027-강릉-옥계헌화로11k-run-2027-04-24",
