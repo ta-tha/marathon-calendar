@@ -1,117 +1,5 @@
 [
   {
-    "id": "marathongo-제36회-진주마라톤-2026-12-13",
-    "title": "제36회 진주마라톤",
-    "eventDate": "2026-12-13",
-    "registrationStart": "2026-10-22",
-    "registrationEnd": "2026-11-16",
-    "location": "진주종합경기장",
-    "region": "경남",
-    "distances": [
-      "풀코스",
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "진주시육상연맹",
-    "sourceUrl": "http://www.jinma.co.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.jinma.co.kr",
-    "source": "마라톤GO",
-    "posterUrl": "https://jinma.co.kr/ko/images/company_img.jpg"
-  },
-  {
-    "id": "marathongo-제5회-밤섬-마라톤-2026-12-13",
-    "title": "제5회 밤섬 마라톤",
-    "eventDate": "2026-12-13",
-    "registrationStart": "2026-08-07",
-    "registrationEnd": "2026-11-22",
-    "location": "상암월드컵공원 평화광장",
-    "region": "서울",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "(사)대한생활체육연맹",
-    "sourceUrl": "http://bamseom.com/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://bamseom.com/",
-    "source": "마라톤GO",
-    "posterUrl": "http://bamseom.com/img/2024/sns_img_202612.jpg"
-  },
-  {
-    "id": "marathongo-제2회-일자산tral-running-2026-12-13",
-    "title": "제2회 일자산TRAL RUNNING",
-    "eventDate": "2026-12-13",
-    "registrationStart": "2026-10-09",
-    "registrationEnd": "2026-10-09",
-    "location": "일자산보훈병원앞",
-    "region": "서울",
-    "distances": [
-      "8km"
-    ],
-    "organizer": "(사)한국산악마라톤연맹",
-    "sourceUrl": "http://koreatrail.net",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://koreatrail.net",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-2026-시즌마감마라톤대회-2026-12-13",
-    "title": "2026 시즌마감마라톤대회",
-    "eventDate": "2026-12-13",
-    "registrationStart": "2026-10-20",
-    "registrationEnd": "2026-11-23",
-    "location": "인천아사이드 경기장 북측 광장",
-    "region": "인천",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "기호일보, 로드스포츠",
-    "sourceUrl": "http://42195race.com/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://42195race.com/",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-2026이순신런페스타-2026-12-13",
-    "title": "2026이순신런페스타",
-    "eventDate": "2026-12-13",
-    "registrationStart": "2026-11-03",
-    "registrationEnd": "2026-12-02",
-    "location": "아산신정호국민관광지야외음악당",
-    "region": "충남",
-    "distances": [
-      "6.4km"
-    ],
-    "organizer": "(사)이순신백의종군길마라톤",
-    "sourceUrl": "http://yssmarathon.com",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://yssmarathon.com",
-    "source": "마라톤GO",
-    "posterUrl": "http://yssmarathon.com/wp-content/themes/yss-marathon/assets/hero-statue-dawn.jpg?ver=1.0.52"
-  },
-  {
-    "id": "marathongo-부산금정산성트레일-2026-12-13",
-    "title": "부산금정산성트레일",
-    "eventDate": "2026-12-13",
-    "registrationStart": "2026-08-15",
-    "registrationEnd": "2026-12-12",
-    "location": "금정산성공원",
-    "region": "부산",
-    "distances": [
-      "18km"
-    ],
-    "organizer": "파브코리아/명품트레일",
-    "sourceUrl": "http://www.mtrailrun.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.mtrailrun.kr/",
-    "source": "마라톤GO"
-  },
-  {
     "id": "marathongo-제2회-청춘-릴레이-마라톤-2026-12-19",
     "title": "제2회 청춘 릴레이 마라톤",
     "eventDate": "2026-12-19",
@@ -446,7 +334,8 @@
     "sourceUrl": "http://kihogprun.co.kr",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://kihogprun.co.kr",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://kihogprun.co.kr/title_img.jpg"
   },
   {
     "id": "marathongo-2027-평창-대관령-알몸마라톤-2027-01-31",
@@ -1433,7 +1322,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
     "source": "마라톤GO",
-    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1797146560"
+    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1797233179"
   },
   {
     "id": "marathongo-2027-강릉-옥계헌화로11k-run-2027-04-24",
