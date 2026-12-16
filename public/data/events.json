@@ -1282,7 +1282,7 @@
     ],
     "organizer": "(사)한국산악마라톤연맹",
     "sourceUrl": "http://koreatrail.net",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://koreatrail.net",
     "source": "마라톤GO"
   },
@@ -1301,7 +1301,7 @@
     ],
     "organizer": "한국장애인문화협회 등",
     "sourceUrl": "http://nanumrun.or.kr/main.php",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://nanumrun.or.kr/main.php",
     "source": "마라톤GO",
     "posterUrl": "https://nanumrun.or.kr/images/common/metaLogo_nanum.png"
@@ -1322,7 +1322,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
     "source": "마라톤GO",
-    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1797342299"
+    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1797409498"
   },
   {
     "id": "marathongo-2027-강릉-옥계헌화로11k-run-2027-04-24",
