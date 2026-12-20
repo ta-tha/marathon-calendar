@@ -1,45 +1,5 @@
 [
   {
-    "id": "marathongo-제2회-청춘-릴레이-마라톤-2026-12-19",
-    "title": "제2회 청춘 릴레이 마라톤",
-    "eventDate": "2026-12-19",
-    "registrationStart": "2026-08-12",
-    "registrationEnd": "2026-12-09",
-    "location": "상암월드컵공원 평화의광장",
-    "region": "서울",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "(사)재한다문화총연합회",
-    "sourceUrl": "http://youngrun.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://youngrun.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://youngrun.kr/img/2025/og_img_2026_02.jpg"
-  },
-  {
-    "id": "marathongo-2026금산-송년-무료-초청-마라톤-축제-2026-12-19",
-    "title": "2026금산 송년 무료 초청 마라톤 축제",
-    "eventDate": "2026-12-19",
-    "registrationStart": "2026-11-24",
-    "registrationEnd": "2026-12-11",
-    "location": "금산세계인삼엑스포주차장",
-    "region": "충남",
-    "distances": [
-      "풀코스",
-      "10K",
-      "4km",
-      "20K"
-    ],
-    "organizer": "전국마라톤협회",
-    "sourceUrl": "http://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29",
-    "source": "마라톤GO"
-  },
-  {
     "id": "marathongo-2026-슬로우런마라톤aka-동계훈련-2026-12-20",
     "title": "2026 슬로우런마라톤(a.k.a. 동계훈련)",
     "eventDate": "2026-12-20",
@@ -622,8 +582,7 @@
     "sourceUrl": "http://jp.myrunup.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://jp.myrunup.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://jp.myrunup.kr/jsp/home/images/donghak_sport_hero_front.png"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-제11회-산불조심한국-서울마라톤-2027-02-28",
