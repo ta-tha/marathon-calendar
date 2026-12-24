@@ -184,6 +184,24 @@
     "posterUrl": "http://jcaaf.com/img/og-thumb.jpg?v=1"
   },
   {
+    "id": "marathongo-2027-전마협-새해맞이-무료초청10k-런-2027-01-16",
+    "title": "2027 전마협 새해맞이 무료초청10k 런",
+    "eventDate": "2027-01-16",
+    "registrationStart": "2026-12-23",
+    "registrationEnd": "2027-01-10",
+    "location": "금산세계인삼엑스포광장",
+    "region": "충남",
+    "distances": [
+      "10K",
+      "5K"
+    ],
+    "organizer": "전국마라톤협회",
+    "sourceUrl": "http://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+    "registrationStatus": "접수중",
+    "registrationUrl": "http://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+    "source": "마라톤GO"
+  },
+  {
     "id": "marathongo-광주-무등산트레일-2027-01-17",
     "title": "광주 무등산트레일",
     "eventDate": "2027-01-17",
@@ -219,6 +237,23 @@
     "registrationUrl": "http://polarbearrun.kr",
     "source": "마라톤GO",
     "posterUrl": "http://polarbearrun.kr/img/bear_og_img.jpg"
+  },
+  {
+    "id": "marathongo-2027-똥바람-알통구보대회-2027-01-23",
+    "title": "2027 똥바람 알통구보대회",
+    "eventDate": "2027-01-23",
+    "registrationStart": "2026-12-24",
+    "registrationEnd": "2027-01-15",
+    "location": "철원군 승일공원 일원",
+    "region": "강원",
+    "distances": [
+      "6.32km"
+    ],
+    "organizer": "(재)철원문화재단",
+    "sourceUrl": "http://winterrun.co.kr",
+    "registrationStatus": "접수중",
+    "registrationUrl": "http://winterrun.co.kr",
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-스노우-트레일-런-태백-2027-2027-01-24",
@@ -296,6 +331,24 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8",
     "source": "마라톤GO"
+  },
+  {
+    "id": "marathongo-1231-run-good-bye-2026-hello-2027-연말-온라인-나눔런-2027-01-31",
+    "title": "1231 RUN (GOOD BYE 2026 · HELLO 2027) 연말 온라인 나눔런",
+    "eventDate": "2027-01-31",
+    "registrationStart": "2026-12-14",
+    "registrationEnd": "2027-01-31",
+    "location": "전국 어디서나",
+    "region": "기타",
+    "distances": [
+      "12.31km"
+    ],
+    "organizer": "SAK80 × 중걷마런",
+    "sourceUrl": "https://jgmrun.com",
+    "registrationStatus": "접수중",
+    "registrationUrl": "https://jgmrun.com",
+    "source": "마라톤GO",
+    "posterUrl": "https://ecimg.cafe24img.com/pg3545b34355621064/khtaha/web/upload/share-image-1-739af9c0cdcd0d87a025d90ea7e03ea7.jpg"
   },
   {
     "id": "marathongo-2027-전마협-고흥-누리호-마라톤대회-2027-02-13",
@@ -564,8 +617,7 @@
     "sourceUrl": "http://jp.myrunup.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://jp.myrunup.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://jp.myrunup.kr/jsp/home/images/donghak_sport_hero_front.png"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-제11회-산불조심한국-서울마라톤-2027-02-28",
@@ -688,6 +740,25 @@
     "posterUrl": "https://sdmrun.com/images/hero-illust-gate.jpg"
   },
   {
+    "id": "marathongo-31절-108주년-기념-마라톤-2027-03-01",
+    "title": "3·1절 108주년 기념 마라톤",
+    "eventDate": "2027-03-01",
+    "registrationStart": "2026-12-23",
+    "registrationEnd": "2027-02-05",
+    "location": "국립인천대학교 송도캠퍼스 동문",
+    "region": "경기",
+    "distances": [
+      "하프",
+      "10K",
+      "5K"
+    ],
+    "organizer": "기호일보, 로드스포츠",
+    "sourceUrl": "http://31day.co.kr/",
+    "registrationStatus": "접수중",
+    "registrationUrl": "http://31day.co.kr/",
+    "source": "마라톤GO"
+  },
+  {
     "id": "marathongo-2027-안양천-새봄맞이-마라톤-2027-03-06",
     "title": "2027 안양천 새봄맞이 마라톤",
     "eventDate": "2027-03-06",
@@ -706,6 +777,26 @@
     "registrationUrl": "http://new-spring.kr/",
     "source": "마라톤GO",
     "posterUrl": "http://new-spring.kr/img/spring_og_img.jpg"
+  },
+  {
+    "id": "marathongo-김해-부추-마라톤-2027-03-06",
+    "title": "김해 부추 마라톤",
+    "eventDate": "2027-03-06",
+    "registrationStart": "2026-12-22",
+    "registrationEnd": "2027-02-24",
+    "location": "김해대동생태체육공원 축구장",
+    "region": "경남",
+    "distances": [
+      "하프",
+      "10K",
+      "5K"
+    ],
+    "organizer": "김해대동면체육회, 전국러닝협회",
+    "sourceUrl": "http://www.gimhae-buchu.kr/",
+    "registrationStatus": "접수중",
+    "registrationUrl": "http://www.gimhae-buchu.kr/",
+    "source": "마라톤GO",
+    "posterUrl": "https://gybiolrevatbcfvlcfis.supabase.co/storage/v1/object/public/site/0cdb6047-60fc-4e31-89e4-cf1f8b8740d1/design/1798003081804-g5x2so.webp"
   },
   {
     "id": "marathongo-2027-무주-반딧불-하프-마라톤-2027-03-07",
@@ -764,6 +855,23 @@
     "registrationUrl": "http://ajgrun.kr/",
     "source": "마라톤GO",
     "posterUrl": "http://ajgrun.kr/img/og_img_ajg_2027.jpg"
+  },
+  {
+    "id": "marathongo-서울-관악산트레일-2027-03-07",
+    "title": "서울 관악산트레일",
+    "eventDate": "2027-03-07",
+    "registrationStart": "2026-12-06",
+    "registrationEnd": "2027-01-16",
+    "location": "낙성공원동상앞(낙성대로77)",
+    "region": "서울",
+    "distances": [
+      "14km"
+    ],
+    "organizer": "파브코리아/명품",
+    "sourceUrl": "http://www.mtrailrun.kr/",
+    "registrationStatus": "접수중",
+    "registrationUrl": "http://www.mtrailrun.kr/",
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-2027-금산-인삼-웰빙-마라톤대회-2027-03-13",
@@ -895,7 +1003,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://sjmelon.kr",
     "source": "마라톤GO",
-    "posterUrl": "http://sjmelon.kr/images/common/thumnail.jpg"
+    "posterUrl": "http://sjmelon.kr/images/common/thumnail.jpg?v=2027"
   },
   {
     "id": "marathongo-제2회-청춘레이스-2027-03-14",
@@ -1151,6 +1259,25 @@
     "posterUrl": "https://cdn.imweb.me/upload/S20261105c20f89c04cd1a/8bf02dec7491d.png"
   },
   {
+    "id": "marathongo-2027-제2회-영암벚꽃전국마라톤대회-2027-04-03",
+    "title": "2027 제2회 영암벚꽃전국마라톤대회",
+    "eventDate": "2027-04-03",
+    "registrationStart": "2026-12-28",
+    "registrationEnd": "2027-02-28",
+    "location": "왕인박사유적지 일원",
+    "region": "전남",
+    "distances": [
+      "10K",
+      "5K"
+    ],
+    "organizer": "영암군,영암군체육회",
+    "sourceUrl": "http://yeongamrun.kr/",
+    "registrationStatus": "접수예정",
+    "registrationUrl": "http://yeongamrun.kr/",
+    "source": "마라톤GO",
+    "posterUrl": "https://yeongamrun.kr/ob-img.jpg"
+  },
+  {
     "id": "marathongo-2027-영주소백산마라톤-2027-04-04",
     "title": "2027 영주소백산마라톤",
     "eventDate": "2027-04-04",
@@ -1169,6 +1296,44 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.sobaekmarathon.go.kr",
     "source": "마라톤GO"
+  },
+  {
+    "id": "marathongo-2027-서울봄꽃레이스-2027-04-04",
+    "title": "2027 서울봄꽃레이스",
+    "eventDate": "2027-04-04",
+    "registrationStart": "2026-12-25",
+    "registrationEnd": "2027-03-15",
+    "location": "신정교하부육상트랙구장",
+    "region": "서울",
+    "distances": [
+      "하프",
+      "10K",
+      "5K"
+    ],
+    "organizer": "(사)대한생활체육마라톤협회",
+    "sourceUrl": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+    "registrationStatus": "접수예정",
+    "registrationUrl": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+    "source": "마라톤GO"
+  },
+  {
+    "id": "marathongo-국립창원대mbc경남-제3회-벚꽃마라톤-2027-04-04",
+    "title": "국립창원대&MBC경남 제3회 벚꽃마라톤",
+    "eventDate": "2027-04-04",
+    "registrationStart": "2027-01-11",
+    "registrationEnd": "2027-02-12",
+    "location": "국립창원대학교 일원",
+    "region": "경남",
+    "distances": [
+      "10K",
+      "5K"
+    ],
+    "organizer": "국립창원대학교, MBC경남",
+    "sourceUrl": "http://run.cwnu.ac.kr",
+    "registrationStatus": "접수예정",
+    "registrationUrl": "http://run.cwnu.ac.kr",
+    "source": "마라톤GO",
+    "posterUrl": "https://d1awlwvid1b84a.cloudfront.net/site_logo/2026/OCTOBER/23/i2610231075_0000041099.png"
   },
   {
     "id": "marathongo-제16회-양천마라톤대회-2027-04-10",
@@ -1226,6 +1391,25 @@
     "registrationUrl": "http://cndu.kr",
     "source": "마라톤GO",
     "posterUrl": "https://cndu.kr/img/og-cheongnamdae.jpg"
+  },
+  {
+    "id": "marathongo-2027-성남-런-페스티벌예정-2027-04-10",
+    "title": "2027 성남 런 페스티벌(예정)",
+    "eventDate": "2027-04-10",
+    "registrationStart": "2027-01-20",
+    "registrationEnd": "2027-02-22",
+    "location": "탄천종합운동장",
+    "region": "경기",
+    "distances": [
+      "10K",
+      "5K"
+    ],
+    "organizer": "성남런페스티벌조직위",
+    "sourceUrl": "http://www.snrun.co.kr",
+    "registrationStatus": "접수예정",
+    "registrationUrl": "http://www.snrun.co.kr",
+    "source": "마라톤GO",
+    "posterUrl": "https://cdn.imweb.me/upload/S2026111780d43e7ef138c/b64e65917da19.png"
   },
   {
     "id": "marathongo-2027-인천k마라톤-2027-04-11",
@@ -1307,6 +1491,23 @@
     "source": "마라톤GO"
   },
   {
+    "id": "marathongo-제6회-산악울트라-utmbitra-2027-04-17",
+    "title": "제6회 산악울트라 UTMB,ITRA",
+    "eventDate": "2027-04-17",
+    "registrationStart": "2026-10-15",
+    "registrationEnd": "2026-12-15",
+    "location": "수서역7번출구",
+    "region": "서울",
+    "distances": [
+      "90km"
+    ],
+    "organizer": "(사)한국산악마라톤연맹",
+    "sourceUrl": "http://koreatrail.net",
+    "registrationStatus": "접수마감",
+    "registrationUrl": "http://koreatrail.net",
+    "source": "마라톤GO"
+  },
+  {
     "id": "marathongo-2027-무안-해안-노을길-걷기-및-마라톤-2027-04-17",
     "title": "2027 무안 해안 노을길 걷기 및 마라톤",
     "eventDate": "2027-04-17",
@@ -1346,23 +1547,6 @@
     "posterUrl": "https://badarun.co.kr/ko/images/company_img.jpg"
   },
   {
-    "id": "marathongo-제6회-산악울트라-utmbitra-2027-04-18",
-    "title": "제6회 산악울트라 UTMB,ITRA",
-    "eventDate": "2027-04-18",
-    "registrationStart": "2026-10-15",
-    "registrationEnd": "2026-12-15",
-    "location": "수서역7번출구",
-    "region": "서울",
-    "distances": [
-      "90km"
-    ],
-    "organizer": "(사)한국산악마라톤연맹",
-    "sourceUrl": "http://koreatrail.net",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://koreatrail.net",
-    "source": "마라톤GO"
-  },
-  {
     "id": "marathongo-2027-나눔-레이스-인-용인-2027-04-18",
     "title": "2027 나눔 레이스 인 용인",
     "eventDate": "2027-04-18",
@@ -1397,7 +1581,8 @@
     "sourceUrl": "http://www.cuk-sports.com/",
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798151634"
   },
   {
     "id": "marathongo-2027-송도이봉주-마라톤-2027-04-18",
@@ -1416,6 +1601,24 @@
     "sourceUrl": "http://runsongdo.co.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://runsongdo.co.kr",
+    "source": "마라톤GO",
+    "posterUrl": "https://runsongdo.co.kr/page-assets/nD7vQ2mS/55036e9f-47cf-4aea-ac1a-665bcfcb12c4/266908408330653"
+  },
+  {
+    "id": "marathongo-제18회-성지순례222-울트라마라톤-2027-04-23",
+    "title": "제18회 성지순례222 울트라마라톤",
+    "eventDate": "2027-04-23",
+    "registrationStart": "2027-01-10",
+    "registrationEnd": "2027-03-31",
+    "location": "명동대성당 가톨릭회관",
+    "region": "서울",
+    "distances": [
+      "222K"
+    ],
+    "organizer": "가톨릭마라톤동호회",
+    "sourceUrl": "http://cprun222k.com",
+    "registrationStatus": "접수예정",
+    "registrationUrl": "http://cprun222k.com",
     "source": "마라톤GO"
   },
   {
@@ -1438,6 +1641,26 @@
     "registrationUrl": "http://www.강릉헌화로11k.com",
     "source": "마라톤GO",
     "posterUrl": "http://www.xn--11k-9o7l940cuub9v9gd5a.com/img/s_img5.jpg"
+  },
+  {
+    "id": "marathongo-2027-서천마라톤-2027-04-24",
+    "title": "2027 서천마라톤",
+    "eventDate": "2027-04-24",
+    "registrationStart": "2026-12-22",
+    "registrationEnd": "2027-02-28",
+    "location": "서천종합운동장",
+    "region": "충남",
+    "distances": [
+      "하프",
+      "10K",
+      "5K",
+      "3km가족런"
+    ],
+    "organizer": "서천군체육회. 서천육상연맹",
+    "sourceUrl": "http://scrun.co.kr/",
+    "registrationStatus": "접수중",
+    "registrationUrl": "http://scrun.co.kr/",
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-2027-통일기원포항마라톤-2027-04-25",
@@ -1590,6 +1813,24 @@
     "posterUrl": "https://cdn.imweb.me/upload/S202601074c079f181bdd3/d6a30e92d2ace.png"
   },
   {
+    "id": "marathongo-제39회utmb-indexitra지리산트레킹-2027-05-16",
+    "title": "제39회UTMB INDEX/ITRA지리산트레킹",
+    "eventDate": "2027-05-16",
+    "registrationStart": "2026-11-08",
+    "registrationEnd": "2027-04-15",
+    "location": "화엄사주차징성삼재중산리",
+    "region": "전남",
+    "distances": [
+      "48km",
+      "40km"
+    ],
+    "organizer": "(사)한국산악마라톤전남광주연맹",
+    "sourceUrl": "http://koreatrail.net",
+    "registrationStatus": "접수중",
+    "registrationUrl": "http://koreatrail.net",
+    "source": "마라톤GO"
+  },
+  {
     "id": "marathongo-2027-금강울트라마라톤-2027-05-22",
     "title": "2027 금강울트라마라톤",
     "eventDate": "2027-05-22",
@@ -1685,6 +1926,24 @@
     "sourceUrl": "http://www.bsama.co.kr/",
     "registrationStatus": "접수예정",
     "registrationUrl": "http://www.bsama.co.kr/",
+    "source": "마라톤GO"
+  },
+  {
+    "id": "marathongo-2027-제24회-빛고을울트라마라톤-2027-06-12",
+    "title": "2027 제24회 빛고을울트라마라톤",
+    "eventDate": "2027-06-12",
+    "registrationStart": "2027-01-01",
+    "registrationEnd": "2027-05-12",
+    "location": "전남광주통합특별시청 야외광장",
+    "region": "광주",
+    "distances": [
+      "100K",
+      "50K"
+    ],
+    "organizer": "빛고을울트라조직위원회",
+    "sourceUrl": "http://gj100k.org",
+    "registrationStatus": "접수예정",
+    "registrationUrl": "http://gj100k.org",
     "source": "마라톤GO"
   },
   {
