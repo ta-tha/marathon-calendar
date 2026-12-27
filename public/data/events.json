@@ -1,25 +1,5 @@
 [
   {
-    "id": "marathongo-2026-코리아-시즌-레이스-2026-12-26",
-    "title": "2026 코리아 시즌 레이스",
-    "eventDate": "2026-12-26",
-    "registrationStart": "2026-08-25",
-    "registrationEnd": "2026-12-16",
-    "location": "상암월드컵공원 평화광장",
-    "region": "서울",
-    "distances": [
-      "하프",
-      "10K",
-      "5K"
-    ],
-    "organizer": "(사)한국경비원협회중앙회",
-    "sourceUrl": "http://k-run.kr",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://k-run.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://k-run.kr/img/sns_korea.jpg"
-  },
-  {
     "id": "marathongo-경주-통포트레일-2026-12-27",
     "title": "경주 통포트레일",
     "eventDate": "2026-12-27",
@@ -32,7 +12,7 @@
     ],
     "organizer": "명품트레일런",
     "sourceUrl": "http://www.mtrailrun.kr/",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://www.mtrailrun.kr/",
     "source": "마라톤GO"
   },
@@ -1583,7 +1563,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
     "source": "마라톤GO",
-    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798320536"
+    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798408644"
   },
   {
     "id": "marathongo-2027-송도이봉주-마라톤-2027-04-18",
