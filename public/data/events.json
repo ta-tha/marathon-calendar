@@ -483,8 +483,7 @@
     "sourceUrl": "http://runable.me",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://runable.me",
-    "source": "마라톤GO",
-    "posterUrl": "https://runable.me/assets/favicon.ico"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-런텐-세종-전국-10k-대회-2027-02-27",
@@ -562,8 +561,7 @@
     "sourceUrl": "http://jp.myrunup.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://jp.myrunup.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://jp.myrunup.kr/jsp/home/images/donghak_sport_hero_front.png"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-제11회-산불조심한국-서울마라톤-2027-02-28",
@@ -1527,7 +1525,8 @@
     "sourceUrl": "http://www.cuk-sports.com/",
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798585919"
   },
   {
     "id": "marathongo-2027-송도이봉주-마라톤-2027-04-18",
@@ -1547,7 +1546,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://runsongdo.co.kr",
     "source": "마라톤GO",
-    "posterUrl": "https://runsongdo.co.kr/page-assets/nD7vQ2mS/55036e9f-47cf-4aea-ac1a-665bcfcb12c4/266908408330653"
+    "posterUrl": "https://runsongdo.co.kr/page-assets/nD7vQ2mS/668f26b7-8548-4cce-b87c-298c4f7f6af6/266908408330653"
   },
   {
     "id": "marathongo-제18회-성지순례222-울트라마라톤-2027-04-23",
