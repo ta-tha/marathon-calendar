@@ -1,40 +1,5 @@
 [
   {
-    "id": "marathongo-경주-통포트레일-2026-12-27",
-    "title": "경주 통포트레일",
-    "eventDate": "2026-12-27",
-    "registrationStart": "2026-08-29",
-    "registrationEnd": "2026-12-26",
-    "location": "경주남산 통일전주차장",
-    "region": "경기",
-    "distances": [
-      "18km"
-    ],
-    "organizer": "명품트레일런",
-    "sourceUrl": "http://www.mtrailrun.kr/",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://www.mtrailrun.kr/",
-    "source": "마라톤GO"
-  },
-  {
-    "id": "marathongo-대회취소-2026-12-28",
-    "title": "대회취소",
-    "eventDate": "2026-12-28",
-    "registrationStart": "2026-09-20",
-    "registrationEnd": "2026-10-15",
-    "location": "대회취소",
-    "region": "서울",
-    "distances": [
-      "10K",
-      "5K"
-    ],
-    "organizer": "대회취소",
-    "sourceUrl": "http://hgru",
-    "registrationStatus": "접수마감",
-    "registrationUrl": "http://hgru",
-    "source": "마라톤GO"
-  },
-  {
     "id": "marathongo-2027-제11회-새해일출런-2027-01-01",
     "title": "2027 제11회 새해일출런",
     "eventDate": "2027-01-01",
@@ -1253,7 +1218,7 @@
     ],
     "organizer": "영암군,영암군체육회",
     "sourceUrl": "http://yeongamrun.kr/",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://yeongamrun.kr/",
     "source": "마라톤GO",
     "posterUrl": "https://yeongamrun.kr/ob-img.jpg"
@@ -1562,8 +1527,7 @@
     "sourceUrl": "http://www.cuk-sports.com/",
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
-    "source": "마라톤GO",
-    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798408644"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-2027-송도이봉주-마라톤-2027-04-18",
