@@ -483,7 +483,8 @@
     "sourceUrl": "http://runable.me",
     "registrationStatus": "접수마감",
     "registrationUrl": "http://runable.me",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://runable.me/assets/favicon.ico"
   },
   {
     "id": "marathongo-런텐-세종-전국-10k-대회-2027-02-27",
@@ -986,8 +987,7 @@
     "sourceUrl": "http://phsteelrun.com",
     "registrationStatus": "접수예정",
     "registrationUrl": "http://phsteelrun.com",
-    "source": "마라톤GO",
-    "posterUrl": "http://phsteelrun.com/jsp/home/images/logo_bak.png"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-제17회-여의도-벚꽃-마라톤대회-2027-03-20",
@@ -1410,10 +1410,9 @@
     ],
     "organizer": "부안군육상연맹",
     "sourceUrl": "http://buan.myrunup.kr",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://buan.myrunup.kr",
-    "source": "마라톤GO",
-    "posterUrl": "http://buan.myrunup.kr/jsp/home/images/buan-2027-og.png"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-2027-고래마라톤-2027-04-11",
@@ -1525,8 +1524,7 @@
     "sourceUrl": "http://www.cuk-sports.com/",
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
-    "source": "마라톤GO",
-    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798585919"
+    "source": "마라톤GO"
   },
   {
     "id": "marathongo-2027-송도이봉주-마라톤-2027-04-18",
