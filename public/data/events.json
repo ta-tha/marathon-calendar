@@ -86,7 +86,7 @@
     ],
     "organizer": "전국마라톤협회",
     "sourceUrl": "http://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
     "source": "마라톤GO"
   },
@@ -254,7 +254,7 @@
     ],
     "organizer": "기호일보, 로드스포츠",
     "sourceUrl": "http://kihogprun.co.kr",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://kihogprun.co.kr",
     "source": "마라톤GO",
     "posterUrl": "https://kihogprun.co.kr/title_img.jpg"
@@ -562,7 +562,8 @@
     "sourceUrl": "http://jp.myrunup.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://jp.myrunup.kr",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "http://jp.myrunup.kr/jsp/home/images/donghak_sport_hero_front.png"
   },
   {
     "id": "marathongo-제11회-산불조심한국-서울마라톤-2027-02-28",
@@ -987,7 +988,8 @@
     "sourceUrl": "http://phsteelrun.com",
     "registrationStatus": "접수예정",
     "registrationUrl": "http://phsteelrun.com",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "http://phsteelrun.com/jsp/home/images/logo_bak.png"
   },
   {
     "id": "marathongo-제17회-여의도-벚꽃-마라톤대회-2027-03-20",
@@ -1412,7 +1414,8 @@
     "sourceUrl": "http://buan.myrunup.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://buan.myrunup.kr",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "http://buan.myrunup.kr/jsp/home/images/buan-2027-og.png"
   },
   {
     "id": "marathongo-2027-고래마라톤-2027-04-11",
@@ -1524,7 +1527,8 @@
     "sourceUrl": "http://www.cuk-sports.com/",
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798758879"
   },
   {
     "id": "marathongo-2027-송도이봉주-마라톤-2027-04-18",
