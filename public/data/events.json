@@ -49,7 +49,7 @@
     ],
     "organizer": "컴포트",
     "sourceUrl": "http://comport.kr/sub/NEVERSTOP/index.html",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://comport.kr/sub/NEVERSTOP/index.html",
     "source": "마라톤GO",
     "posterUrl": "https://comport.kr/web/upload/share-image-1-f3045d6e703b1a2ee0ed42e93a4153b9.png"
@@ -123,7 +123,7 @@
     ],
     "organizer": "제천시육상연맹",
     "sourceUrl": "http://jcaaf.com/",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://jcaaf.com/",
     "source": "마라톤GO",
     "posterUrl": "http://jcaaf.com/img/og-thumb.jpg?v=1"
@@ -213,7 +213,7 @@
     ],
     "organizer": "태백철인3종협회",
     "sourceUrl": "http://snowtrail.kr",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://snowtrail.kr",
     "source": "마라톤GO",
     "posterUrl": "https://cdn.imweb.me/upload/S202411168d2a2157091e3/58a8dd3e5b887.png"
@@ -461,7 +461,7 @@
     ],
     "organizer": "전국마라톤협회",
     "sourceUrl": "http://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15",
     "source": "마라톤GO"
   },
@@ -523,7 +523,8 @@
     "sourceUrl": "http://dkrun.co.kr",
     "registrationStatus": "접수중",
     "registrationUrl": "http://dkrun.co.kr",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://dkrun.co.kr/images/og_image.png?v=e80cfc591403fd47"
   },
   {
     "id": "marathongo-2027-대구마라톤-2027-02-28",
@@ -946,7 +947,7 @@
     ],
     "organizer": "성주군체육회",
     "sourceUrl": "http://sjmelon.kr",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://sjmelon.kr",
     "source": "마라톤GO",
     "posterUrl": "http://sjmelon.kr/images/common/thumnail.jpg?v=2027"
@@ -1085,7 +1086,7 @@
     ],
     "organizer": "(주)울산매일신문사",
     "sourceUrl": "http://www.ulsanmaeilmara.com",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://www.ulsanmaeilmara.com",
     "source": "마라톤GO"
   },
@@ -1161,7 +1162,7 @@
     ],
     "organizer": "합천군체육회",
     "sourceUrl": "http://www.hcmrt.or.kr/ko/index.html",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://www.hcmrt.or.kr/ko/index.html",
     "source": "마라톤GO",
     "posterUrl": "https://hcmrt.or.kr/ko/images/company_img.jpg"
@@ -1239,7 +1240,7 @@
     ],
     "organizer": "영주시, 매일신문사",
     "sourceUrl": "http://www.sobaekmarathon.go.kr",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://www.sobaekmarathon.go.kr",
     "source": "마라톤GO"
   },
@@ -1333,7 +1334,7 @@
     ],
     "organizer": "청남대울트라마라톤조직위",
     "sourceUrl": "http://cndu.kr",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://cndu.kr",
     "source": "마라톤GO",
     "posterUrl": "https://cndu.kr/img/og-cheongnamdae.jpg"
@@ -1487,7 +1488,7 @@
     ],
     "organizer": "기장바다마라톤조직위",
     "sourceUrl": "http://www.badarun.co.kr",
-    "registrationStatus": "접수중",
+    "registrationStatus": "접수마감",
     "registrationUrl": "http://www.badarun.co.kr",
     "source": "마라톤GO",
     "posterUrl": "https://badarun.co.kr/ko/images/company_img.jpg"
@@ -1528,7 +1529,7 @@
     "registrationStatus": "접수중",
     "registrationUrl": "http://www.cuk-sports.com/",
     "source": "마라톤GO",
-    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798758879"
+    "posterUrl": "https://storage.googleapis.com/cr-resource/image/97dc9c2b10eb5860ca00292efc7e7e10/ucksports/650/9dd45a6326f68eb47f0333f64cee8fe5.png?_1798845582"
   },
   {
     "id": "marathongo-2027-송도이봉주-마라톤-2027-04-18",
@@ -1606,7 +1607,8 @@
     "sourceUrl": "http://scrun.co.kr/",
     "registrationStatus": "접수중",
     "registrationUrl": "http://scrun.co.kr/",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://scrun.co.kr/images/og_image.png?v=ea970e096fdcf0ec"
   },
   {
     "id": "marathongo-2027-통일기원포항마라톤-2027-04-25",
@@ -1699,7 +1701,8 @@
     "sourceUrl": "http://soaam.runningdr.co.kr",
     "registrationStatus": "접수예정",
     "registrationUrl": "http://soaam.runningdr.co.kr",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://soaam.runningdr.co.kr/images/og_image.png?v=6250f44a6bdc93e5"
   },
   {
     "id": "marathongo-제39회지리산utmb-index-및-itra-2027-05-16",
@@ -1833,7 +1836,8 @@
     "sourceUrl": "http://amarunsb.com/",
     "registrationStatus": "접수예정",
     "registrationUrl": "http://amarunsb.com/",
-    "source": "마라톤GO"
+    "source": "마라톤GO",
+    "posterUrl": "https://amarunsb.com/images/og_image.png?v=5504b55639067aa7"
   },
   {
     "id": "marathongo-제4회-마스터즈-하프-마라톤-2027-05-23",
@@ -1870,7 +1874,7 @@
     ],
     "organizer": "(사)부산아마추어마라톤클럽연맹",
     "sourceUrl": "http://www.bsama.co.kr/",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://www.bsama.co.kr/",
     "source": "마라톤GO"
   },
@@ -1888,7 +1892,7 @@
     ],
     "organizer": "빛고을울트라조직위원회",
     "sourceUrl": "http://gj100k.org",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://gj100k.org",
     "source": "마라톤GO"
   },
@@ -1907,7 +1911,7 @@
     ],
     "organizer": "영덕군",
     "sourceUrl": "http://www.runmp.kr",
-    "registrationStatus": "접수예정",
+    "registrationStatus": "접수중",
     "registrationUrl": "http://www.runmp.kr",
     "source": "마라톤GO"
   },
